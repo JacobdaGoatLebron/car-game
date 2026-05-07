@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "car-game",
+  "compatibility_date": "2026-05-07",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "car-deploy"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
